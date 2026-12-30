@@ -1,0 +1,24 @@
+{
+  "name": "fish",
+  "version": "1.0.0",
+  "description": "F.I.S.H. - Fast Ideal Star-path Helper - A web tool for Umbra (Eclipse) tree optimization",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/samuel12216321-maker/fish.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  },
+  "keywords": [
+    "umbra",
+    "eclipse",
+    "optimizer",
+    "game-tool"
+  ]
+}
