@@ -1586,4 +1586,8 @@ o.onclick=async()=>{d.showModal();if(!d.querySelector('iframe')){const f=documen
 const L=document.getElementById('lang'),T={es:['Compendio','✕ Cerrar'],en:['Compendium','✕ Close'],tl:['Kompendyum','✕ Isara']},tr=()=>{const[a,b]=T[L.value]||T.es;o.textContent=a;d.setAttribute('aria-label',a);d.querySelector('button').textContent=b};
 L.addEventListener('change',tr);document.addEventListener('click',()=>setTimeout(tr,50));tr();
 d.querySelector('button').onclick=()=>d.close();document.querySelector('header #gopen').after(o)})();</script>
+<script>
+  window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
 </body></html>
